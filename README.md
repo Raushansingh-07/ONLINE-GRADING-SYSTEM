@@ -124,11 +124,10 @@ npm run dev
 
 ## Comprehensive Documentation
 
-- [📁 Entity-Relationship (ER) Diagram & Schema](docs/ER-diagram.md)
-- [📁 System Architecture & Technical Specifications](docs/architecture.md)
-- [📁 REST API Endpoints & Specification](docs/API-documentation.md)
-- [📁 50+ College Viva & Technical Defense Questions Guide](docs/viva_questions_guide.md)
-
+- [ Entity-Relationship (ER) Diagram & Schema](docs/ER-diagram.md)
+- [ System Architecture & Technical Specifications](docs/architecture.md)
+- [ REST API Endpoints & Specification](docs/API-documentation.md)
+- 
 ---
 
 ## Grading Scale Configuration
