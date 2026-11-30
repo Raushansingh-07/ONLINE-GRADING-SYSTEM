@@ -112,7 +112,7 @@ npm run dev
 
 ---
 
-## 📊 Database Schema & SQL Scripts
+## Database Schema & SQL Scripts
 
 | File | Description |
 | :--- | :--- |
@@ -122,7 +122,7 @@ npm run dev
 
 ---
 
-## 📖 Comprehensive Documentation
+## Comprehensive Documentation
 
 - [📁 Entity-Relationship (ER) Diagram & Schema](docs/ER-diagram.md)
 - [📁 System Architecture & Technical Specifications](docs/architecture.md)
