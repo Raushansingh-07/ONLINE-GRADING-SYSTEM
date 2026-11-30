@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 130" width="100%" height="100%">
+  <defs>
+    <linearGradient id="vitGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="50%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="vitBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="50%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Emblem / Crest Circle -->
+  <g transform="translate(15, 10)">
+    <!-- Outer Shield / Circle -->
+    <circle cx="55" cy="55" r="50" fill="#0B132B" stroke="url(#vitGold)" stroke-width="3" filter="url(#shadow)"/>
+    <circle cx="55" cy="55" r="44" fill="none" stroke="url(#vitGold)" stroke-width="1.2" stroke-dasharray="3,2"/>
+    
+    <!-- Sun Rays & Rising Sun -->
+    <circle cx="55" cy="42" r="14" fill="url(#vitGold)"/>
+    <path d="M55 22 L55 26 M55 58 L55 62 M35 42 L39 42 M71 42 L75 42 M41 28 L44 31 M66 53 L69 56 M41 56 L44 53 M66 31 L69 28" stroke="url(#vitGold)" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- Open Book / Wisdom -->
+    <path d="M38 52 Q55 48 55 60 Q55 48 72 52 L70 70 Q55 65 55 74 Q55 65 40 70 Z" fill="#FFFFFF" opacity="0.95"/>
+    <path d="M55 60 L55 74" stroke="#0B132B" stroke-width="1.5"/>
+
+    <!-- Temple Gopuram / Academic Pillar silhouette -->
+    <polygon points="55,30 48,46 62,46" fill="#FFFFFF" opacity="0.8"/>
+    
+    <!-- Stars / Excellence -->
+    <circle cx="32" cy="55" r="2" fill="url(#vitGold)"/>
+    <circle cx="78" cy="55" r="2" fill="url(#vitGold)"/>
+  </g>
+
+  <!-- Text Section -->
+  <!-- "VIT" Acronym -->
+  <g transform="translate(135, 15)">
+    <!-- Letters VIT -->
+    <text x="0" y="62" font-family="'Segoe UI', 'Trebuchet MS', 'Arial Black', sans-serif" font-weight="900" font-size="64" letter-spacing="4" fill="#FFFFFF">
+      V<tspan fill="#60A5FA">I</tspan><tspan fill="#FBBF24">T</tspan>
+    </text>
+    
+    <!-- "CHENNAI" Campus Tag -->
+    <rect x="165" y="24" width="95" height="24" rx="6" fill="#FBBF24" opacity="0.2" stroke="#FBBF24" stroke-width="1"/>
+    <text x="212" y="40" font-family="'Segoe UI', Arial, sans-serif" font-weight="800" font-size="12" letter-spacing="2" fill="#FBBF24" text-anchor="middle">
+      CHENNAI
+    </text>
+
+    <!-- Full Sub-Title: Vellore Institute of Technology -->
+    <text x="2" y="86" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="14" letter-spacing="2.5" fill="#E2E8F0">
+      VELLORE INSTITUTE OF TECHNOLOGY
+    </text>
+
+    <!-- Accreditation note -->
+    <text x="2" y="102" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" font-size="10.5" letter-spacing="1.5" fill="#94A3B8">
+      (Deemed to be University under section 3 of UGC Act, 1956)
+    </text>
+  </g>
+</svg>

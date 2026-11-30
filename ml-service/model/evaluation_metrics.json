@@ -1,0 +1,44 @@
+{
+    "model_metadata": {
+        "regressor_algorithm": "RandomForestRegressor (n_estimators=120, max_depth=12)",
+        "classifier_algorithm": "RandomForestClassifier (n_estimators=100, max_depth=10)",
+        "training_samples": 1200,
+        "testing_samples": 300,
+        "features_used": [
+            "previous_percentage",
+            "previous_gpa",
+            "internal_marks",
+            "assignment_marks",
+            "practical_marks",
+            "midterm_marks",
+            "attendance_percentage",
+            "study_hours_weekly",
+            "failed_subjects",
+            "completed_credits"
+        ]
+    },
+    "regression_metrics": {
+        "MAE": 2.3689,
+        "RMSE": 2.9379,
+        "R2_Score": 0.9781,
+        "Baseline_Linear_R2": 0.9837
+    },
+    "classification_metrics": {
+        "Accuracy": 0.9733,
+        "Precision": 0.974,
+        "Recall": 0.9733,
+        "F1_Score": 0.9734
+    },
+    "feature_importances": {
+        "previous_percentage": 0.207,
+        "previous_gpa": 0.0203,
+        "internal_marks": 0.1364,
+        "assignment_marks": 0.1112,
+        "practical_marks": 0.062,
+        "midterm_marks": 0.4224,
+        "attendance_percentage": 0.0131,
+        "study_hours_weekly": 0.0078,
+        "failed_subjects": 0.0188,
+        "completed_credits": 0.0011
+    }
+}
