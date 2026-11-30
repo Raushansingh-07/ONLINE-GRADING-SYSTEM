@@ -127,8 +127,7 @@ npm run dev
 - [ Entity-Relationship (ER) Diagram & Schema](docs/ER-diagram.md)
 - [ System Architecture & Technical Specifications](docs/architecture.md)
 - [ REST API Endpoints & Specification](docs/API-documentation.md)
-- 
----
+  
 
 ## Grading Scale Configuration
 
