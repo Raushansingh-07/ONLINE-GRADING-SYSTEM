@@ -12,7 +12,7 @@ A complete, production-ready, full-stack college project integrating **Relationa
 
 ---
 
-## 🌟 Key Highlights & Engineering Features
+## Key Highlights & Engineering Features
 
 - **Relational DBMS (3NF)**: 11 normalized tables (`users`, `students`, `teachers`, `subjects`, `enrollments`, `marks`, `attendance`, `performance`, `predictions`, `recommendations`, `academic_years`) with foreign keys, unique composite constraints, check constraints, indexes, and analytical SQL views.
 - **Automated Grading Engine**:
@@ -22,15 +22,15 @@ A complete, production-ready, full-stack college project integrating **Relationa
   Automatically maps marks to grades ($\text{A}^+, \text{A}, \text{B}^+, \text{B}, \text{C}, \text{D}, \text{F}$), grade points ($10.0 \dots 0.0$), and pass/fail verdicts.
 - **Genuine AI/ML Microservice**: FastAPI service running a trained **Random Forest Regressor & Classifier** ($R^2 = 0.978$, MAE $= 2.36$, Accuracy $= 97.33\%$). Analyzes attendance, continuous assessments, and historical trends to forecast final scores, evaluate risk tiers, and generate personalized academic remediation plans.
 - **Interactive Role-Based Frontend**:
-  - 👑 **Admin Portal**: Institutional KPI metrics, grade distributions, pass/backlog donut charts, student & faculty CRUD directories, and global batch ML inference.
-  - 👨‍🏫 **Faculty Portal**: Live interactive gradebook with instant client preview calculations, attendance register with percentage calculation, and at-risk student monitors.
-  - 🎓 **Student Portal**: Personal GPA trajectory, detailed breakdown marksheet, subject attendance bars, AI score forecasts, and official printable academic transcripts.
+  -  **Admin Portal**: Institutional KPI metrics, grade distributions, pass/backlog donut charts, student & faculty CRUD directories, and global batch ML inference.
+  -  **Faculty Portal**: Live interactive gradebook with instant client preview calculations, attendance register with percentage calculation, and at-risk student monitors.
+  -  **Student Portal**: Personal GPA trajectory, detailed breakdown marksheet, subject attendance bars, AI score forecasts, and official printable academic transcripts.
 - **Enterprise Security & Registration**: Self-registration for students and faculty with instant profile creation, stateless JWT Authentication with BCrypt password hashing, and granular Role-Based Access Control (`ADMIN`, `TEACHER`, `STUDENT`).
 - **Resilient AI Circuit Fallback**: Automatic fallback to built-in mathematical inference if the Python microservice is offline, ensuring 100% UI uptime.
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ```
                                       ┌──────────────────────────────────────────┐
@@ -61,7 +61,7 @@ A complete, production-ready, full-stack college project integrating **Relationa
 
 ---
 
-## ⚡ 1-Click Demo Accounts
+##  1-Click Demo Accounts
 
 | Role | Username / Email | Password | Access Capabilities |
 | :--- | :--- | :--- | :--- |
@@ -71,7 +71,7 @@ A complete, production-ready, full-stack college project integrating **Relationa
 
 ---
 
-## 🚀 Quick Start Guide
+##  Quick Start Guide
 
 ### Prerequisites
 - **Java JDK 17+** (or Java 21/26)
@@ -131,7 +131,7 @@ npm run dev
 
 ---
 
-## 🎯 Grading Scale Configuration
+## Grading Scale Configuration
 
 | Score Range (%) | Letter Grade | Grade Points | Standing Verdict |
 | :---: | :---: | :---: | :--- |
@@ -145,7 +145,7 @@ npm run dev
 
 ---
 
-## 👥 Contributors & College Capstone Details
+##  Contributors & College Capstone Details
 
 - **Project Title**: Automated Student Grading System Using DBMS, Machine Learning and Artificial Intelligence
 - **Academic Domain**: Database Management Systems, Machine Learning & Full-Stack Web Development
